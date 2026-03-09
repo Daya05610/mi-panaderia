@@ -59,9 +59,9 @@ button:hover {
 nav {
     background-color: #8b4513; /* Cafe chocolate */
     padding: 10px 0;
-    position: sticky; /* Se queda fijo arriba al bajar la pagina */
+    position: static; /* Se queda fijo arriba al bajar la pagina */
     top: 0;
-    z-index: 1000;
+    z-index: 100;
 }
 
 nav ul {
@@ -139,7 +139,22 @@ header h1 {
     width: 100%;
     height: 100%;
     background-color: rgba(0, 0, 0, 0.6); /* Negro con transparencia */
+    z-index: 9999 !important; /* Esto lo pone al frente de todo */
 }
+/* 2. La caja blanca del formulario */
+.contenido-modal {
+    background-color: #fdf5e6;
+    margin: 10% auto;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%; /* Ajustado para que el celular no se salga */
+    max-width: 350px;
+    position: relative; /* Necesario para que el index funcione aqui */
+    z-index: 1000; /* Un paso mas adelante que el fondo oscuro */
+}
+
+
+
 
 /* La caja blanca del formulario */
 .contenido-modal {
