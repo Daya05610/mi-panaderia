@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONLINE BAKERY</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><h1>Panaderia Con Todo El Sabor</h1></header>
+    <nav>
+        <ul>
+            <li><a href="#salados">Especialidades de Pan de Queso</a></li>
+            <li><a href="#dulces">Especialidades de Panes Dulces</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li class="item-carrito">Carrito: <span id="contador-carrito">0</span></li>
+                <li><button id="btnAbrir">Ingresar</button></li>
+            </ul>
+        </nav>
+
+
+
+    </nav>
+
+    <img src="images/logo.jpg" alt="logo">
+    <p><mark>¡Bienvenido a nuestra panadería! <br>Descubre los deliciosos productos que ofrecemos</mark></p>
+
+    <main>
+        <section id="salados">
+            <h2>Especialidades de Pan de Queso</h2>
+            <article>
+                <img src="images/pan-de-queso.webp" alt="Pan de Queso">
+                <h3>Pan Relleno con Queso</h3>
+                <p>Precio: $2.500</p>
+                <button>Agregar al Carrito</button> 
+            </article>
+
+            <article>
+                <img src="images/palitos-de-pan.webp" alt="Palitos de Pan">
+                <h3>Palitos de Pan</h3>
+                <p>Precio: $1.000</p>
+                <button>Agregar al Carrito</button>
+            </article>
+
+            <article>
+                <img src="images/pan-frances.webp" alt="pan frances">
+                <h3>Pan Frances</h3>
+                <p>Precio: $3.000</p>
+                <button>Agregar al Carrito</button>
+            </article>
+
+            <article>
+                <img src="images/focaccia.webp" alt="Focaccia">
+                <h3>Focaccia</h3>
+                <p>Precio: $4.000</p>
+                <button>Agregar al Carrito</button>
+            </article>
+
+            <article>
+                <img src="images/rollos-de-media-luna.webp" alt="Rollos de Media Luna">
+                <h3>Rollos de Media Luna</h3>
+                <p>Precio: $2.800</p>
+                <button>Agregar al Carrito</button>
+            </article>
+        </section>
+
+
+        <section id="dulces">
+            <h2>Especialidades de panes Dulces</h2>
+            <article>
+                <img src="images/donas.webp" alt="Donas">
+                <h3>Donas</h3>
+                <p>Precio: $1.500</p>
+                <button>Agregar al Carrito</button>
+            </article>
+
+            <article>
+                <img src="images/pan-de-huevo.webp" alt="Pan de Huevo">
+                <h3>Pan de Huevo</h3>
+                <p>Precio: $2.000</p>
+                <button>Agregar al Carrito</button>
+            </article>
+
+            <article>
+                <img src="images/pan-de-horno-holandes.webp" alt="Pan de Horno Holandés">
+                <h3>Pan de Horno Holandés</h3>
+                <p>Precio: $5.500</p>
+                <button>Agregar al Carrito</button>
+            </article>
+
+            <article>
+                <img src="images/galletas.webp" alt="Galletas">
+                <h3>Galletas</h3>
+                <p>Precio: $1.000</p>
+                <button>Agregar al Carrito</button>
+            </article>
+        </section>
+
+    </main>
+
+    <footer id="contacto">
+        <h2>Contacto y Ubicacion</h2>
+        <p>Panaderia Con Todo El Sabor</p>
+        <p>Direccion: Calle principal #255, Ciudad Bogotá</p>
+        <p>Teléfono: +57 3214445567</p>
+        <p>Email: panaderiacontodoelsabor25@gmail.com</p>
+        <p>Horario: Lunes a Viernes, 7:00 AM - 8:00 PM</p>
+    </footer>
+
+    <li><button id="btnAbrir">Ingresar</button></li>
+    <div id="miModal" class="modal">
+        <div class="contenido-modal"><span class="cerrar">&times;</span>
+            <h2>Iniciar Sesión</h2>
+            <form>
+                <label for="usuario">Usuario:</label>
+                <input type="text" id="usuario" name="usuario" required>
+
+                <label for="password">Contraseña:</label>
+                <input type="password" id="password" name="password" required>
+
+                <button type="submit">Entrar</button>
+            </form> 
+            <p>¿No tienes cuenta?<a href="#" id="ir-a-registro">Regístrate aquí</a></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+   
+</body>
+</html

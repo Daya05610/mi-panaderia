@@ -1,0 +1,203 @@
+body {
+    background-color: #fdf5e6; /*Un color crema como de harina*/
+}
+h1 {
+    color: #8b4513; /*Un cafe chocolate para el título*/
+    text-align: center;
+}
+
+/*Esto acomodara tus productos en una cuadrícula de 3 columnas*/
+section {
+    display: grid; /*Activa la cuadricula*/
+    grid-template-columns: repeat(3,1fr); /* Crea 3 columnas iguales */
+    gap: 20px; /*Espacio entre productos*/
+    padding: 20px;
+    background-color: white; /* Para que el estante resalte */
+    margin: 20px;
+    border-radius: 15px;
+}
+
+/* Par que todas que todas las fotos de pan se vean del mismo tamaño */
+img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Ajusta la imagen sin distorsionarla */
+    border-radius: 10px;
+}
+
+/* Un toque de estilo a cada cuadrito de pan */
+article {
+    text-align: center;
+    border: 1px solid #ddd; 
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #fffaf0; /* Un color hueso para el fondo del pan  */
+}
+
+
+/* Estilo para los botones de agregar al carrito */
+button {
+    background-color: #8B4513; /* Un color cafe chocolate */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px; /* bordes redondeados */
+    cursor: pointer; /* Cambia la flecha por una manita */
+    font-weight: bold;
+    transition: 0.3s; /* Hace que el cambio de color sea suave */
+}
+
+
+/* Efecto cuando pasas el mouse */
+button:hover {
+    background-color: #a0522d; /* Un cafe mas claro al tocarlo */
+    transform: scale(1.05); /*  Se hace un poquito mas grande */
+}
+
+
+/* Diseño de la barra de navegación */
+nav {
+    background-color: #8b4513; /* Cafe chocolate */
+    padding: 10px 0;
+    position: sticky; /* Se queda fijo arriba al bajar la pagina */
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none; /* Quita los puntos de la lista */
+    display: flex; /* Pone los elementos en fila */
+    justify-content: center; /* Los centra horizontalmente */
+    gap: 30px; /* Espacio entre los botones */
+    margin: 0;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none; /* Quita el subrayado azul*/
+    font-weight: bold;
+    font-family: sans-serif; /*usamos una fuente limpia del sistema */
+}
+
+nav a:hover {
+    color: #fdf5e6; /* Cambia a color crema cuando pasas el mouse */
+}
+
+
+/* Diseño del pie de página */
+footer {
+    background-color: #3d1f0a; /* Un cafe mas oscuro para el cierre */
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    font-family: sans-serif;
+}
+
+footer h2 {
+    color: #fdf5e6; /* Un titulo en color crema */
+    margin-bottom: 10px;
+}
+
+    
+/* Estilo para pantallas pequeñas (celulares) */ 
+@media (max-width: 600px) {
+    section {
+        grid-template-columns: 1fr; /* Cambia a una columna para pantallas pequeñas */
+        gap: 15px;
+    }
+    nav ul {
+        flex-direction: column; /* El menu se pone uno debajo del otro */
+        align-items: center;
+    } 
+}
+
+/* Definamos el movimiento */
+@keyframes entradaSuave {
+    from {
+        opacity: 0;
+        transform: translateY(30px); /* Empieza 30px mas abajo */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0); /* Termina en su posición original */
+    }
+}
+
+/* Tambien al titulo para que resalte */
+header h1 {
+    animation: entradaSuave 1.5s ease-in-out; 
+}
+
+
+/* El fondo oscuro que cubre toda la pantalla */
+.modal {
+    display: none; /* Oculto por defecto */
+    position: fixed; /* Por encima de todo */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* Negro con transparencia */
+}
+
+/* La caja blanca del formulario */
+.contenido-modal {
+    background-color: #fdf5e6; /* Tu color crema de panaderia */
+    margin: 10% auto; /* Centrado arriba y abajo */
+    padding: 30px;
+    border-radius: 15px;
+    width: 350px; /*Ancho fijo para que se vea como tarjeta */
+    box-shadow: 0 5px 15px rgba (0,0,0,0.3);
+    text-align: center;
+} 
+
+
+/* Estilo para las etiquetas de texto */
+.contenido-modal label {
+    display: block; /* Pone la etiqueta arriba del cuadro */
+    text-align: left;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #3d1f0a;
+}
+
+/* Estilo para los cuadros de entrada (input) */
+.contenido-modal input {
+    width: 100%; /* Ocupa todo el ancho disponible */
+    padding: 10px;
+    margin-top: 5px; 
+    border: 1px solid #8b4513;
+    border-radius: 5px;
+    box-sizing: border-box; /* Evita que el cuadro se salga de la tarjeta */
+}
+
+/* Estilo para que el botón "Entrar" dentro del modal */
+.contenido-modal button[type="submit"] {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #8b4513;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.item-carrito {
+    color: white;
+    font-weight: bold;
+    font-family: sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#contador-carrito {
+    background-color: #ff4d4d; /* Un rojo llamativo */
+    color: white;
+    padding: 2px 8px;
+    border-radius: 50%; /* Lo hace circular */
+    font-size: 0.9em;
+}
+    
